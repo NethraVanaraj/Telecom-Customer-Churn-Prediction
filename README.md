@@ -78,10 +78,9 @@ Telecom-Customer-Churn-Prediction/
 The preprocessing stage includes:
 
 - Inspecting the dataset structure and data types.
-- Checking missing values and duplicate records.
+- Checking missing values and removing 300 duplicate records.
 - Examining potential outliers.
 - Separating input features from the target variable.
-- Excluding the customer identifier from predictive features.
 - Examining potential data leakage.
 - Preparing features for machine learning.
 
@@ -158,7 +157,7 @@ The images folder contains selected outputs from the notebook, including data ex
 
 1. Download or clone this repository.
 2. Install Python and the required libraries.
-3. Place the dataset in the location specified in the notebook.
+3. The notebook downloads the dataset using ucimlrepo; internet is required
 4. Open the Jupyter Notebook.
 5. Run the cells in order.
 6. Review the visualisations and model evaluation results.
