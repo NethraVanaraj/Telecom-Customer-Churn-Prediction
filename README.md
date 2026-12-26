@@ -137,6 +137,23 @@ This allows the trained model to be loaded for future predictions using the same
 
 The images folder contains selected outputs from the notebook, including data exploration, model evaluation and feature importance visualisations.
 
+## Visualisation Results
+
+### Customer Churn Distribution
+![Churn Distribution](images/churn_distribution.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+### Model Comparison
+![Model Comparison](images/model_comparison.png)
+
+### Confusion Matrix
+![Confusion Matrix](images/confusion_matrix.png)
+
+### Feature Importance
+![Feature Importance](images/feature_importance.png)
+
 ## How to Run the Project
 
 1. Download or clone this repository.
