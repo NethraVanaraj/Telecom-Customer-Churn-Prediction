@@ -162,6 +162,10 @@ The images folder contains selected outputs from the notebook, including data ex
 5. Run the cells in order.
 6. Review the visualisations and model evaluation results.
 
+## Project Explanation Video
+
+[Watch the Project Explanation Video](https://drive.google.com/file/d/1-TEABrrERnwwQxZi7CKgAg2Zldj-b93P/view?usp=drive_link)
+
 ## Conclusion
 
 This project demonstrates the application of machine learning to customer churn prediction, from data preparation and exploratory analysis to model evaluation and interpretation.
