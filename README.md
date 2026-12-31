@@ -106,7 +106,7 @@ The evaluation considers:
 - Recall
 - F1-score
 - ROC-AUC
-- PR-AUC
+- Average Precision (AP)
 - Confusion Matrix
 
 The notebook contains the implementation and the corresponding evaluation outputs.
